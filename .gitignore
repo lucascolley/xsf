@@ -40,6 +40,9 @@ build/
 # test executable extension
 *.test
 
+# bulb outputs
+.bulb/
+
 # pixi environments
 .pixi
 *.egg-info
